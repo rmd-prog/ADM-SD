@@ -21,6 +21,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # Fail closed: never deploy a Worker config that omits the existing D1 binding.
+      - name: Validate persistent D1 binding
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const config = JSON.parse(fs.readFileSync('wrangler.jsonc', 'utf8'));
+          const binding = (config.d1_databases || []).find(item => item.binding === 'DB');
+          if (!binding || !binding.database_id || !binding.database_name) {
+            console.error('DEPLOY DIBATALKAN: wrangler.jsonc belum mendeklarasikan D1 binding DB secara lengkap.');
+            console.error('Tambahkan d1_databases dengan binding=DB, database_name, dan database_id dari database D1 ADM-SD yang SUDAH ADA.');
+            console.error('Tidak ada database yang dibuat atau data yang diubah oleh pemeriksaan ini.');
+            process.exit(1);
+          }
+          console.log('D1 binding DB ditemukan. Deploy boleh dilanjutkan.');
+          NODE
+
       - name: Deploy Worker
         uses: cloudflare/wrangler-action@v3
         with:

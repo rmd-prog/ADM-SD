@@ -787,7 +787,7 @@ function showPage(p){
   if((isGuruKelas()||isGuruMapel())&&['teachers','importScores','backup'].includes(p))p='dashboard';
   const target=id(p);
   if(!target){console.warn('[SIAP GURU] Halaman belum tersedia:',p);return false;}
-  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active));target.classList.add('active');document.querySelectorAll('.navbtn').forEach(x=>x.classList.toggle('active',x.dataset.page===p));const sidebar=id('sidebar');if(sidebar)sidebar.classList.remove('open');if(p==='students')renderStudents();if(p==='teachers')renderTeachers();if(p==='scores')renderScores();if(p==='report')renderReport();if(p==='reference')renderReference();return true;}
+  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));target.classList.add('active');document.querySelectorAll('.navbtn').forEach(x=>x.classList.toggle('active',x.dataset.page===p));const sidebar=id('sidebar');if(sidebar)sidebar.classList.remove('open');if(p==='students')renderStudents();if(p==='teachers')renderTeachers();if(p==='scores')renderScores();if(p==='report')renderReport();if(p==='reference')renderReference();return true;}
 // Public navigation bridge for the SIAP GURU modern sidebar (loaded as a separate script).
 window.showPage=showPage;
 function renderStats(){const students=db.students.filter(s=>!isGuruKelas()||normalizeRombel(s.rombel||s.kelas)===allowedClass());const keys=new Set(students.map(s=>String(s.nis)));const scores=isGuruKelas()?Object.keys(db.scores).filter(k=>keys.has(String(k).split('|')[0])).length:Object.keys(db.scores).length;id('statStudents').textContent=students.length;id('statScores').textContent=scores;id('statTeachers').textContent=isGuruKelas()?'1':db.teachers.length}

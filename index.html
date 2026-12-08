@@ -402,47 +402,39 @@ html[data-theme=dark] input,html[data-theme=dark] select,html[data-theme=dark] t
 <div class="layout">
 <aside id="sidebar" class="side v13-sidebar">
 <div class="side-title">MENU UTAMA</div>
-<button type="button" class="navbtn v13-home active" data-page="dashboard"><span class="v13-main-icon">🏠</span><span>Dashboard</span></button>
-<div class="menu-group v13-group"><button type="button" class="navgroup"><span><span class="v13-main-icon">👨‍🏫</span> ADMINISTRASI GURU</span><span class="v13-chevron">▾</span></button><div class="submenu">
-<button type="button" class="navbtn" data-page="aiGenerate">📝 Jurnal &amp; Refleksi</button>
-<button type="button" class="navbtn admin-only" data-page="teachers">👩‍🏫 Data Guru</button>
-</div></div>
-<div class="menu-group v13-group"><button type="button" class="navgroup"><span><span class="v13-main-icon">📚</span> PERANGKAT PEMBELAJARAN</span><span class="v13-chevron">▾</span></button><div class="submenu">
+<button type="button" class="navbtn v13-home active" data-page="dashboard"><span class="v13-main-icon">🏠</span><span>Beranda</span></button>
+<div class="menu-group v13-group">
+<button type="button" class="navgroup" aria-expanded="false"><span><span class="v13-main-icon">📚</span> Pembelajaran</span><span class="v13-chevron">▾</span></button>
+<div class="submenu">
 <button type="button" class="navbtn" data-page="cp">CP — Capaian Pembelajaran</button>
 <button type="button" class="navbtn" data-page="tp">TP — Tujuan Pembelajaran</button>
 <button type="button" class="navbtn" data-page="atp">ATP — Alur Tujuan Pembelajaran</button>
 <button type="button" class="navbtn" data-page="prota">Prota — Program Tahunan</button>
 <button type="button" class="navbtn" data-page="prosem">Prosem — Program Semester</button>
 <button type="button" class="navbtn" data-page="rpm">RPM / Modul Ajar</button>
+<button type="button" class="navbtn" data-page="aiGenerate">📝 Jurnal &amp; Refleksi</button>
 <button type="button" class="navbtn" data-page="aiGenerate">📄 Bahan Ajar &amp; LKPD</button>
+<button type="button" class="navbtn" data-page="aiGenerate">✨ Generator Perangkat &amp; Materi</button>
 </div></div>
-<div class="menu-group v13-group"><button type="button" class="navgroup"><span><span class="v13-main-icon">📝</span> PENILAIAN</span><span class="v13-chevron">▾</span></button><div class="submenu">
+<div class="menu-group v13-group">
+<button type="button" class="navgroup" aria-expanded="false"><span><span class="v13-main-icon">📝</span> Asesmen</span><span class="v13-chevron">▾</span></button>
+<div class="submenu">
 <button type="button" class="navbtn" data-page="aiGenerate">🤖 Generate Soal</button>
 <button type="button" class="navbtn" data-page="aiGenerate">📋 Kisi-kisi</button>
 <button type="button" class="navbtn" data-page="aiGenerate">🎯 Rubrik</button>
 <button type="button" class="navbtn" data-page="scores">✍️ Input Nilai</button>
-<button type="button" class="navbtn" data-page="report">📊 Rekap / Rapor</button>
 <button type="button" class="navbtn" data-page="aiGenerate">📈 Analisis Hasil</button>
-<button type="button" class="navbtn" data-page="aiGenerate">🔄 Remedial</button>
-<button type="button" class="navbtn" data-page="aiGenerate">🚀 Pengayaan</button>
+<button type="button" class="navbtn" data-page="aiGenerate">🔄 Remedial &amp; Pengayaan</button>
 <button type="button" class="navbtn" data-page="aiGenerate">🧠 Deskripsi Hasil Belajar</button>
 <button type="button" class="navbtn admin-only" data-page="importScores">📥 Import Nilai</button>
 </div></div>
-<div class="menu-group v13-group"><button type="button" class="navgroup"><span><span class="v13-main-icon">👥</span> DATA SISWA</span><span class="v13-chevron">▾</span></button><div class="submenu">
-<button type="button" class="navbtn" data-page="students">📋 Daftar Siswa</button>
-<button type="button" class="navbtn admin-only" data-page="students">📥 Import Siswa</button>
-</div></div>
-<div class="menu-group v13-group"><button type="button" class="navgroup"><span><span class="v13-main-icon">🤖</span> AI GENERATOR SUPER</span><span class="v13-chevron">▾</span></button><div class="submenu">
-<button type="button" class="navbtn" data-page="aiGenerate">✨ Semua Generator AI</button>
-<button type="button" class="navbtn" data-page="aiGenerate">📚 Perangkat &amp; Materi</button>
-<button type="button" class="navbtn" data-page="aiGenerate">📝 Asesmen</button>
-<button type="button" class="navbtn" data-page="aiGenerate">👨‍🏫 Administrasi Guru</button>
-</div></div>
-<div class="menu-group v13-group"><button type="button" class="navgroup"><span><span class="v13-main-icon">📊</span> LAPORAN &amp; DOKUMEN</span><span class="v13-chevron">▾</span></button><div class="submenu">
+<button type="button" class="navbtn v13-home" data-page="students"><span class="v13-main-icon">👥</span><span>Peserta Didik</span></button>
+<div class="menu-group v13-group">
+<button type="button" class="navgroup" aria-expanded="false"><span><span class="v13-main-icon">📁</span> Dokumen</span><span class="v13-chevron">▾</span></button>
+<div class="submenu">
 <button type="button" class="navbtn" data-page="report">📑 Laporan &amp; Rapor</button>
 <button type="button" class="navbtn" data-page="reference">📖 Referensi SIBI</button>
-</div></div>
-<div class="menu-group v13-group admin-only"><button type="button" class="navgroup"><span><span class="v13-main-icon">⚙️</span> PENGATURAN</span><span class="v13-chevron">▾</span></button><div class="submenu">
+<button type="button" class="navbtn admin-only" data-page="teachers">👩‍🏫 Data Guru</button>
 <button type="button" class="navbtn admin-only" data-page="backup">💾 Backup / Restore</button>
 </div></div>
 </aside>

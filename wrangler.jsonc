@@ -2,5 +2,12 @@
   "name": "adm-sd",
   "main": "src/secure-worker.js",
   "compatibility_date": "2026-09-06",
-  "account_id": "1059f6c3f94755e9562d95cfd16ff6d1"
+  "account_id": "1059f6c3f94755e9562d95cfd16ff6d1",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "si-nilai-v8",
+      "database_id": "a55a822b-b63d-46d6-9c4d-5820bc505b2a"
+    }
+  ]
 }
